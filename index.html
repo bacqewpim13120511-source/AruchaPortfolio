@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arucha Portfolio</title>
+  <meta name="description" content="พอร์ตโฟลิโอของไค นากามูระ นักพัฒนา Full-Stack และวิศวกร AI">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="circuit-canvas" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <nav class="navbar" aria-label="เมนูหลัก">
+      <a href="#hero" class="logo">
+        <span class="logo-bracket">&lt;</span>CHA<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="เปิด/ปิดเมนูนำทาง">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link" data-nav>หน้าแรก</a></li>
+        <li><a href="#about" class="nav-link" data-nav>เกี่ยวกับ</a></li>
+        <li><a href="#skills" class="nav-link" data-nav>ทักษะ</a></li>
+        <li><a href="#projects" class="nav-link" data-nav>ผลงาน</a></li>
+        <li><a href="#experience" class="nav-link" data-nav>ประสบการณ์</a></li>
+        <li><a href="#contact" class="nav-link" data-nav>ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+      <div class="hero-inner reveal">
+
+        <div class="hero-text">
+          <p class="eyebrow">Arucha Suaikakao // พอร์ตโฟลิโอ v2.6</p>
+          <h1 class="hero-title">
+            อรุชา <span class="glitch" data-text="สวยค้าข้าว">สวยค้าข้าว</span>
+          </h1>
+          <h2 class="hero-role">
+            <span id="typed-text"></span><span class="cursor" aria-hidden="true">| -----></span>
+          </h2>
+          <p class="hero-desc">
+            สาขาวิชา Digital and Information Technology <br>
+            คณะ วิศวกรรมศาสตร์และเทคโนโลยี
+            <a href="http://pim.ac.th" target="_blank">สถาบันการจัดการปัญญาภิวัฒน์</a>
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>ดูผลงาน</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <span>ติดต่อ</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-ring">
+            <div class="profile-ring-inner">
+              <img src="Profile.jpg"
+                  alt="ภาพประจำตัว" class="profile-img" width="280" height="280" loading="eager">
+            </div>
+            <svg class="profile-ring-svg" viewBox="0 0 300 300" aria-hidden="true">
+              <circle cx="150" cy="150" r="142" class="ring-track"></circle>
+              <circle cx="150" cy="150" r="142" class="ring-progress"></circle>
+            </svg>
+            <span class="ring-tag ring-tag-1">Unity</span>
+            <span class="ring-tag ring-tag-2">FULL-STACK</span>
+            <span class="ring-tag ring-tag-3">UI Design</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="เลื่อนไปยังส่วนเกี่ยวกับ">
+        <span>เลื่อนลง</span>
+        <span class="scroll-cue-line"></span>
+      </a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal">01 // เกี่ยวกับ</p>
+        <h2 class="section-title reveal">ACCESSING PROFILE...</h2>
+
+        <div class="about-grid">
+          <div class="glass-card about-card reveal">
+            <p>
+              ผมเป็นนักศึกษาชั้นปีที่ 2 สาขาเทคโนโลยีสารสนเทศ
+              ที่มีความสนใจด้านการพัฒนาเกม (Game Development)
+              และการเขียนโปรแกรม ปัจจุบันกำลังศึกษาและฝึกฝนการพัฒนาเกมด้วย
+              Unity รวมถึงเรียนรู้การออกแบบ Gameplay, UI และระบบต่าง ๆ
+              ภายในเกม เพื่อสร้างผลงานที่สนุกและใช้งานได้จริง
+            </p>
+            <p>
+              นอกจากการพัฒนาเกมแล้ว ผมยังสนใจการพัฒนาเว็บไซต์และเทคโนโลยีใหม่ ๆ
+              โดยชอบทดลองสร้างโปรเจกต์เพื่อพัฒนาทักษะ และเรียนรู้จากการลงมือทำอยู่เสมอ
+            </p>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-num" data-count="2">0</span><span class="stat-suffix"></span>
+                <span class="stat-label">ปีการศึกษา</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-count="8+">0</span>
+                <span class="stat-label">โปรเจกต์</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-count="2">0</span>
+                <span class="stat-label">เกมที่กำลังพัฒนา</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card about-card reveal">
+            <h3 class="card-subhead">ข้อมูลโดยย่อ</h3>
+            <ul class="fact-list">
+              <li><span>สถานะ</span><strong>นักศึกษาชั้นปีที่ 2</strong></li>
+              <li><span>ความสนใจ</span><strong>Game Development</strong></li>
+              <li><span>เครื่องมือ</span><strong>Unity, C#, HTML, CSS, JavaScript</strong></li>
+              <li><span>เป้าหมาย</span><strong>Game Developer</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal">02 // ระบบทักษะ</p>
+        <h2 class="section-title reveal">Expertise and skill level</h2>
+
+        <div class="skills-grid">
+          <div class="glass-card reveal">
+            <h3 class="card-subhead">Programming</h3>
+            <div class="skill-bar" data-level="80">
+              <div class="skill-bar-head"><span>HTML / CSS</span><span class="skill-pct">0%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-bar" data-level="70">
+              <div class="skill-bar-head"><span>JavaScript</span><span class="skill-pct">0%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-bar" data-level="65">
+              <div class="skill-bar-head"><span>C#</span><span class="skill-pct">0%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+          </div>
+
+          <div class="glass-card reveal">
+            <h3 class="card-subhead">Game Development</h3>
+            <div class="skill-bar" data-level="70">
+              <div class="skill-bar-head"><span>Unity Engine</span><span class="skill-pct">0%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-bar" data-level="60">
+              <div class="skill-bar-head"><span>Game Design</span><span class="skill-pct">0%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-bar" data-level="65">
+              <div class="skill-bar-head"><span>UI Design</span><span class="skill-pct">0%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+          </div>
+
+          <div class="glass-card reveal">
+            <h3 class="card-subhead">Tools</h3>
+            <div class="skill-bar" data-level="70">
+              <div class="skill-bar-head"><span>Git / GitHub</span><span class="skill-pct">0%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-bar" data-level="65">
+              <div class="skill-bar-head"><span>MySQL</span><span class="skill-pct">0%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-bar" data-level="60">
+              <div class="skill-bar-head"><span>Figma</span><span class="skill-pct">0%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal">03 // ระบบที่ปล่อยใช้งานจริง</p>
+        <h2 class="section-title reveal">Selected works</h2>
+
+        <div class="projects-grid">
+
+          <article class="glass-card project-card reveal tilt-card">
+            <div class="project-glow"></div>
+            <div class="project-head">
+              <span class="project-tag">GAME PROJECT</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Space Shooter – เกมยิงยานอวกาศ</h3>
+            <p>
+              ผู้เล่นควบคุมยานยิงศัตรูที่เข้ามา พร้อมระบบคะแนนและอัปเกรดยาน
+              ฝึกการเขียนระบบการชน (collision detection) และการเคลื่อนไหวของวัตถุ
+            </p>
+            <ul class="project-stack">
+              <li>C#</li><li>Unity</li><li>Physics2D</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://example.com" class="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer">ดูตัวอย่าง</a>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal tilt-card">
+            <div class="project-glow"></div>
+            <div class="project-head">
+              <span class="project-tag">GAME PROJECT</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>Orbit — ระบบจัดตารางเวลาสำหรับทีม</h3>
+            <p>
+              Platform Adventure – เกมกระโดดข้ามสิ่งกีดขวาง  
+              เกมแนว Mario ที่มีระบบแรงโน้มถ่วงและการกระโดด
+              ฝึกการออกแบบฉากและการจัดการ sprite
+            </p>
+            <ul class="project-stack">
+              <li>JavaScript</li><li>Phaser</li><li>Tiled Map Editor</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://example.com" class="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer">ดูตัวอย่าง</a>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal tilt-card">
+            <div class="project-glow"></div>
+            <div class="project-head">
+              <span class="project-tag">GAME PROJECT</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3>Quiz Master – เกมถามตอบ</h3>
+            <p>
+              เกมที่ผู้เล่นเลือกคำตอบจากตัวเลือก พร้อมระบบจับเวลาและคะแนน
+              ฝึกการเขียนระบบ UI และการตรวจสอบคำตอบ
+            </p>
+            <ul class="project-stack">
+              <li>C#</li><li>Unity</li><li>Animator Controller</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://example.com" class="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer">ดูตัวอย่าง</a>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal tilt-card">
+            <div class="project-glow"></div>
+            <div class="project-head">
+              <span class="project-tag">GAME PROJECT</span>
+              <span class="project-year">2023</span>
+            </div>
+            <h3>Card Battle – เกมการ์ดต่อสู้</h3>
+            <p>
+              ผู้เล่นเลือกการ์ดเพื่อโจมตีหรือป้องกัน พร้อมระบบ deck และการสุ่ม
+              ฝึกการจัดการข้อมูลจำนวนมากและการคำนวณผลลัพธ์
+            </p>
+            <ul class="project-stack">
+              <li>Python</li><li>Pygame</li><li>JSON</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://example.com" class="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer">ดูตัวอย่าง</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="experience">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal">04 // บันทึกการทำงาน</p>
+        <h2 class="section-title reveal">Timeline of experiences</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-date">2024 — ปัจจุบัน</span>
+              <h3>นักศึกษาปี 2</h3>
+              <p>กำลังศึกษาในมหาวิทยาลัยและพัฒนาโปรเจคเกม
+              เข้าร่วมกิจกรรม Hackathon และแข่งขันออกแบบเกม
+              ฝึกทักษะการทำงานร่วมกับทีมและการนำเสนอผลงาน</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-date">2023 — 2024</span>
+              <h3>เข้ามหาวิทยาลัย</h3>
+              <p>เตรียมตัวเข้าคณะวิศวกรรมศาสตร์/วิทยาการคอมพิวเตอร์
+              ทำโครงงานเกมเล็ก ๆ เป็น Portfolio
+              สอบติดมหาวิทยาลัยในสาขาที่สนใจ</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-date">2022 — 2023</span>
+              <h3>แข่งขันศิลปะหัตถกรรม</h3>
+              <p>เข้าร่วมการแข่งขันศิลปะหัตถกรรมระดับโรงเรียนและจังหวัด
+              ฝึกทักษะการทำงานเป็นทีมและการคิดเชิงสร้างสรรค์
+              ได้รับรางวัลชมเชยและประสบการณ์การนำเสนอผลงาน</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-date">2021 — 2022</span>
+              <h3>พัฒนาทักษะการเขียนโปรแกรม</h3>
+              <p>เริ่มเรียนรู้ภาษา C และ Java ผ่านโปรเจคเล็ก ๆ
+              ฝึกการแก้ปัญหาเชิงตรรกะและการออกแบบโครงสร้างโปรแกรม
+              เข้าร่วม Coding Camp ของโรงเรียน</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal">05 // ช่องทางสื่อสาร</p>
+        <h2 class="section-title reveal">ส่งข้อความถึงผม</h2>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info reveal">
+            <h3 class="card-subhead">มาสร้างอะไรบางอย่างด้วยกัน</h3>
+            <p>
+              หากคุณกำลังมองหาคนทำงานที่มีความรับผิดชอบและสร้างสรรค์
+              พร้อมส่งมอบผลงานที่มีคุณภาพและตรงตามความต้องการ
+              สามารถทำงานร่วมทีมได้อย่างราบรื่นและมีประสิทธิภาพ
+              เลือกคนที่พร้อมจะช่วยให้งานของคุณสำเร็จ
+              <br>ติดต่อเลย!! ----->
+            </p>
+            <ul class="contact-details">
+              <li>
+                <span class="contact-label">อีเมล</span>
+                <a href="mailto:bacqewpim13120511@gmail.com">bacqewpim13120511@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-label">ที่ตั้ง</span>
+                <span>321 หมู่ 3 ตำบล จรเข้สามพัน อำเภอ อู่ทอง จังหวัด สุพรรณบุรี 12271</span>
+              </li>
+              <li>
+                <span class="contact-label">สถานะ</span>
+                <span class="status-dot"></span> เปิดรับโปรเจกต์ใหม่
+              </li>
+            </ul>
+          </div>
+
+          <form class="glass-card contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="name">ชื่อ</label>
+              <input type="text" id="name" name="name" placeholder="ชื่อของคุณ" autocomplete="name">
+              <span class="form-error" id="name-error"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="subject">หัวข้อ</label>
+              <input type="text" id="subject" name="subject" placeholder="เรื่องนี้เกี่ยวกับอะไร?">
+              <span class="form-error" id="subject-error"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="message">ข้อความ</label>
+              <textarea id="message" name="message" rows="5" placeholder="เล่าเกี่ยวกับโปรเจกต์ของคุณ..."></textarea>
+              <span class="form-error" id="message-error"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              <span id="submit-label">ส่งข้อความ</span>
+            </button>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-bracket">&lt;</span>CHA<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="social-links" aria-label="ลิงก์โซเชียลมีเดีย">
+        <li>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.6 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.7 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2ZM8.3 18.5H5.7V9.8h2.6v8.7ZM7 8.6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm11.5 9.9h-2.6v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4v4.7H10V9.8h2.5v1.2c.4-.7 1.3-1.4 2.7-1.4 2.9 0 3.4 1.9 3.4 4.3v4.6Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M18.9 2H22l-7.2 8.2L23 22h-6.6l-5.2-6.8L5.2 22H2l7.7-8.8L1.5 2h6.8l4.7 6.2L18.9 2Zm-1.2 18h1.8L7.4 4h-2l12.3 16Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:hello@kainakamura.dev" aria-label="อีเมล">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2 .4v.2l8 5.4 8-5.4v-.2H4Zm16 2.5-7.4 5a1 1 0 0 1-1.2 0L4 8.4V18h16V8.4Z"/></svg>
+          </a>
+        </li>
+      </ul>
+
+      <p class="footer-copy">© <span id="year"></span> อรุชา สวยค้าข้าว สร้างด้วย HTML, CSS และ Vanilla JS</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
