@@ -56,9 +56,9 @@
   const typedTextEl = document.getElementById('typed-text');
   const roles = [
     'นักศึกษา DIT-PIM ',
-    'วิศวกร AI / ML',
-    'สถาปนิกระบบ',
-    'ช่างฝีมืออินเทอร์เฟซ'
+    'สถาบันการจัดการปัญญาภิวัฒน์',
+    'Programming',
+    'Game Development'
   ];
 
   function typeLoop() {
